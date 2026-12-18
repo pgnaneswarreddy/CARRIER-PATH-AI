@@ -1,0 +1,20 @@
+🚀 Introducing CareerPath AI — From Job Search to Job Readiness
+
+I am building CareerPath AI, an IT-focused career-readiness website with two guided journeys:
+
+🎓 Freshers: Understand recruiter expectations, review your resume against a job description, identify skills to strengthen, plan suitable applications and practise interviews.
+
+🔄 Career-gap candidates: Explain career breaks honestly, refresh relevant skills, tailor resumes to suitable IT roles, organise applications and practise return-to-work interviews.
+
+The prototype brings together:
+• Resume and job-description text comparison
+• Skill-gap guidance
+• IT role exploration
+• Interview practice
+• Application tracking
+
+Technology: Python | SQL/SQLite | Statistics concepts | NLP | Machine Learning | Streamlit
+
+My goal is to make job preparation clearer and more structured. This prototype does not guarantee shortlisting or employment; it is designed to help candidates prepare more thoughtfully.
+
+#CareerPathAI #Python #DataScience #SQL #MachineLearning #NLP #CareerDevelopment

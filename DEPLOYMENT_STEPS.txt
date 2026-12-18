@@ -1,0 +1,21 @@
+CAREERPATH AI — DEPLOYMENT
+
+The repository is structured for Streamlit Community Cloud.
+
+1. Open https://share.streamlit.io/
+2. Sign in using the GitHub account that owns this repository.
+3. Select "Create app" or "Deploy an app".
+4. Repository: pgnaneswarreddy/CARRIER-PATH-AI
+5. Branch: main
+6. Main file path: app.py
+7. Select Deploy.
+8. After the app finishes building, copy the public app URL.
+
+Run locally on Windows:
+1. Open this repository folder in VS Code.
+2. Open Terminal > New Terminal.
+3. Run:
+   python -m pip install -r requirements.txt
+   python -m streamlit run app.py
+
+The app uses illustrative sample roles. It does not fetch live vacancies, submit applications, or guarantee shortlisting or employment.
